@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this exact zero-float Cohn-Elkies certificate or its dual verifiers, please cite this artifact."
+title: "Self-Dual Balanced-Scale Zero-Float Cohn-Elkies Upper Bound for Translative Packings of Regular Tetrahedra in R^3 (C_102f)"
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-26
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/c102f-tetrahedron-packing-certificate"
+keywords:
+  - tetrahedron packing
+  - cuboctahedron packing
+  - Cohn-Elkies linear programming bound
+  - B3 invariant sum of squares
+  - zero-float computer-assisted proof
+  - Bernstein positivity certificate
